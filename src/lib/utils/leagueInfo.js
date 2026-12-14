@@ -1,5 +1,5 @@
 /*   STEP 1   */
-export const leagueID = "1180189701410533376"; // your league ID
+export const leagueID = "1312852237600428032"; // your league ID
 export const leagueName = "PHI SIG DYNASTY"; // your league name
 export const dues = 25; // (optional) used in template constitution page
 export const dynasty = true; // true for dynasty leagues, false for redraft and keeper
